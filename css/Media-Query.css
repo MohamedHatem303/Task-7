@@ -1,0 +1,61 @@
+@media (min-width: 768px) {
+  .word1 h1 {
+    font-size: 4.5rem;
+  }
+}
+@media (min-width: 768px) {
+  .word1 span {
+    font-size: 2.5rem;
+  }
+}
+@media (min-width: 768px) {
+  .word-4 p {
+    padding: 0 5rem;
+  }
+}
+@media (min-width: 992px) {
+  .word-4 p {
+    padding: 0 8rem;
+  }
+}
+@media (min-width: 1200px) {
+  .word-4 p {
+    padding: 0 13rem;
+  }
+}
+@media (min-width: 767px) {
+  .blog-card {
+    margin-bottom: 3rem;
+  }
+}
+@media (min-width: 768px) {
+  .box-shadow-full {
+    padding: 3rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .img-box {
+    padding: 3rem;
+  }
+}
+@media (min-width: 768px) {
+  .article-title {
+    font-size: 1.9rem;
+  }
+}
+@media (min-width: 768px) {
+  .box-comments {
+    padding: 3rem;
+  }
+}
+@media (min-width: 768px) {
+  .form-comments {
+    padding: 3rem;
+  }
+}
+@media (min-width: 768px) {
+  .widget-sidebar {
+    padding: 3rem;
+  }
+}
